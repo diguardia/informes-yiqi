@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-29T17:50:50.049Z",
+  "generado": "2026-11-30T22:33:58.272Z",
   "cuenta": "370211010327709",
   "version": "v25.0",
   "anio": 2026,
@@ -377,21 +377,21 @@
     },
     "2026": {
       "desde": "2026-01-01",
-      "hasta": "2026-11-29",
+      "hasta": "2026-11-30",
       "ytd": {
-        "alcance": 814923,
-        "gasto": 4683031,
-        "impresiones": 1962908,
+        "alcance": 816427,
+        "gasto": 4704426,
+        "impresiones": 1971494,
         "conv": 1538,
-        "inter": 165020,
-        "clics": 54791,
+        "inter": 166719,
+        "clics": 55401,
         "campanas": [
           {
             "nombre": "Puedes vender más / costos · Julio–Agosto",
-            "gasto": 1094211,
-            "impresiones": 546370,
+            "gasto": 1099571,
+            "impresiones": 549845,
             "resultadoTipo": "clics",
-            "resultado": 21797,
+            "resultado": 21909,
             "costoResultado": 50
           },
           {
@@ -420,10 +420,10 @@
           },
           {
             "nombre": "Precotizador · nov 2026",
-            "gasto": 302444,
-            "impresiones": 128654,
+            "gasto": 316459,
+            "impresiones": 131349,
             "resultadoTipo": "clics",
-            "resultado": 11355,
+            "resultado": 11811,
             "costoResultado": 27
           },
           {
@@ -460,10 +460,10 @@
           },
           {
             "nombre": "Tiendanube · integración · Sep 2026",
-            "gasto": 100566,
-            "impresiones": 128928,
+            "gasto": 102585,
+            "impresiones": 131344,
             "resultadoTipo": "clics",
-            "resultado": 2345,
+            "resultado": 2388,
             "costoResultado": 43
           },
           {
@@ -1047,37 +1047,37 @@
           "key": "nov",
           "mes": 11,
           "desde": "2026-11-01",
-          "hasta": "2026-11-29",
-          "parcial": true,
-          "alcance": 153172,
-          "gasto": 477317,
-          "impresiones": 290860,
+          "hasta": "2026-11-30",
+          "parcial": false,
+          "alcance": 156762,
+          "gasto": 498712,
+          "impresiones": 299446,
           "conv": 14,
-          "inter": 36498,
-          "clics": 14985,
+          "inter": 38197,
+          "clics": 15595,
           "campanas": [
             {
               "nombre": "Precotizador · nov 2026",
-              "gasto": 302444,
-              "impresiones": 128654,
+              "gasto": 316459,
+              "impresiones": 131349,
               "resultadoTipo": "clics",
-              "resultado": 11355,
+              "resultado": 11811,
               "costoResultado": 27
             },
             {
               "nombre": "Puedes vender más / costos · Julio–Agosto",
-              "gasto": 119740,
-              "impresiones": 104154,
+              "gasto": 125100,
+              "impresiones": 107629,
               "resultadoTipo": "clics",
-              "resultado": 2507,
+              "resultado": 2619,
               "costoResultado": 48
             },
             {
               "nombre": "Tiendanube · integración · Sep 2026",
-              "gasto": 44115,
-              "impresiones": 53708,
+              "gasto": 46134,
+              "impresiones": 56124,
               "resultadoTipo": "clics",
-              "resultado": 1043,
+              "resultado": 1086,
               "costoResultado": 42
             },
             {
@@ -1094,21 +1094,21 @@
     }
   },
   "desde": "2026-01-01",
-  "hasta": "2026-11-29",
+  "hasta": "2026-11-30",
   "ytd": {
-    "alcance": 814923,
-    "gasto": 4683031,
-    "impresiones": 1962908,
+    "alcance": 816427,
+    "gasto": 4704426,
+    "impresiones": 1971494,
     "conv": 1538,
-    "inter": 165020,
-    "clics": 54791,
+    "inter": 166719,
+    "clics": 55401,
     "campanas": [
       {
         "nombre": "Puedes vender más / costos · Julio–Agosto",
-        "gasto": 1094211,
-        "impresiones": 546370,
+        "gasto": 1099571,
+        "impresiones": 549845,
         "resultadoTipo": "clics",
-        "resultado": 21797,
+        "resultado": 21909,
         "costoResultado": 50
       },
       {
@@ -1137,10 +1137,10 @@
       },
       {
         "nombre": "Precotizador · nov 2026",
-        "gasto": 302444,
-        "impresiones": 128654,
+        "gasto": 316459,
+        "impresiones": 131349,
         "resultadoTipo": "clics",
-        "resultado": 11355,
+        "resultado": 11811,
         "costoResultado": 27
       },
       {
@@ -1177,10 +1177,10 @@
       },
       {
         "nombre": "Tiendanube · integración · Sep 2026",
-        "gasto": 100566,
-        "impresiones": 128928,
+        "gasto": 102585,
+        "impresiones": 131344,
         "resultadoTipo": "clics",
-        "resultado": 2345,
+        "resultado": 2388,
         "costoResultado": 43
       },
       {
@@ -1764,37 +1764,37 @@
       "key": "nov",
       "mes": 11,
       "desde": "2026-11-01",
-      "hasta": "2026-11-29",
-      "parcial": true,
-      "alcance": 153172,
-      "gasto": 477317,
-      "impresiones": 290860,
+      "hasta": "2026-11-30",
+      "parcial": false,
+      "alcance": 156762,
+      "gasto": 498712,
+      "impresiones": 299446,
       "conv": 14,
-      "inter": 36498,
-      "clics": 14985,
+      "inter": 38197,
+      "clics": 15595,
       "campanas": [
         {
           "nombre": "Precotizador · nov 2026",
-          "gasto": 302444,
-          "impresiones": 128654,
+          "gasto": 316459,
+          "impresiones": 131349,
           "resultadoTipo": "clics",
-          "resultado": 11355,
+          "resultado": 11811,
           "costoResultado": 27
         },
         {
           "nombre": "Puedes vender más / costos · Julio–Agosto",
-          "gasto": 119740,
-          "impresiones": 104154,
+          "gasto": 125100,
+          "impresiones": 107629,
           "resultadoTipo": "clics",
-          "resultado": 2507,
+          "resultado": 2619,
           "costoResultado": 48
         },
         {
           "nombre": "Tiendanube · integración · Sep 2026",
-          "gasto": 44115,
-          "impresiones": 53708,
+          "gasto": 46134,
+          "impresiones": 56124,
           "resultadoTipo": "clics",
-          "resultado": 1043,
+          "resultado": 1086,
           "costoResultado": 42
         },
         {
