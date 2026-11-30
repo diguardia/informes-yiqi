@@ -16,17 +16,11 @@
   /* ── CSS propio del entregable. Solo tokens del DS, sin hex. ── */
   html, body { overflow-x: clip; }
   body {
-    background:
-      radial-gradient(circle at 72% 8%,  rgba(0,204,255,.07), transparent 28%),
-      radial-gradient(circle at 12% 60%, rgba(0,204,255,.04), transparent 22%),
-      var(--bg);
+    background: var(--bg);
     min-height: 100vh;
   }
   html[data-theme="light"] body {
-    background:
-      radial-gradient(circle at 72% 8%,  rgba(0,159,199,.06), transparent 28%),
-      radial-gradient(circle at 12% 60%, rgba(0,159,199,.04), transparent 22%),
-      var(--bg);
+    background: var(--bg);
   }
 
   .topbar {
