@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-07T22:51:50.597Z",
+  "generado": "2026-12-08T21:21:49.734Z",
   "cuenta": "370211010327709",
   "version": "v25.0",
   "anio": 2026,
@@ -377,21 +377,21 @@
     },
     "2026": {
       "desde": "2026-01-01",
-      "hasta": "2026-12-07",
+      "hasta": "2026-12-08",
       "ytd": {
-        "alcance": 834606,
-        "gasto": 4851436,
-        "impresiones": 2020811,
-        "conv": 1553,
-        "inter": 176003,
-        "clics": 58257,
+        "alcance": 835507,
+        "gasto": 4877284,
+        "impresiones": 2028045,
+        "conv": 1555,
+        "inter": 177165,
+        "clics": 58560,
         "campanas": [
           {
             "nombre": "Puedes vender más / costos · Julio–Agosto",
-            "gasto": 1128721,
-            "impresiones": 570509,
+            "gasto": 1131935,
+            "impresiones": 573114,
             "resultadoTipo": "clics",
-            "resultado": 22582,
+            "resultado": 22655,
             "costoResultado": 50
           },
           {
@@ -420,10 +420,10 @@
           },
           {
             "nombre": "Precotizador · nov 2026",
-            "gasto": 364591,
-            "impresiones": 141831,
+            "gasto": 369086,
+            "impresiones": 142816,
             "resultadoTipo": "clics",
-            "resultado": 13662,
+            "resultado": 13843,
             "costoResultado": 27
           },
           {
@@ -460,10 +460,10 @@
           },
           {
             "nombre": "Tiendanube · integración · Sep 2026",
-            "gasto": 113612,
-            "impresiones": 145332,
+            "gasto": 115119,
+            "impresiones": 147414,
             "resultadoTipo": "clics",
-            "resultado": 2663,
+            "resultado": 2696,
             "costoResultado": 43
           },
           {
@@ -481,6 +481,14 @@
             "resultadoTipo": "conversaciones",
             "resultado": 11,
             "costoResultado": 7235
+          },
+          {
+            "nombre": "WhatsApp · operación en orden · dic 2026",
+            "gasto": 75333,
+            "impresiones": 5745,
+            "resultadoTipo": "conversaciones",
+            "resultado": 17,
+            "costoResultado": 4431
           },
           {
             "nombre": "Publicación de Instagram: La automatización...",
@@ -505,14 +513,6 @@
             "resultadoTipo": "conversaciones",
             "resultado": 24,
             "costoResultado": 2666
-          },
-          {
-            "nombre": "WhatsApp · operación en orden · dic 2026",
-            "gasto": 58701,
-            "impresiones": 4183,
-            "resultadoTipo": "conversaciones",
-            "resultado": 15,
-            "costoResultado": 3913
           },
           {
             "nombre": "Publicación: \"Reserva tu demo. Link en bio. #erp #importaciones\"",
@@ -1102,46 +1102,46 @@
           "key": "dic",
           "mes": 12,
           "desde": "2026-12-01",
-          "hasta": "2026-12-07",
+          "hasta": "2026-12-08",
           "parcial": true,
-          "alcance": 31567,
-          "gasto": 142189,
-          "impresiones": 47302,
-          "conv": 15,
-          "inter": 8824,
-          "clics": 2672,
+          "alcance": 36420,
+          "gasto": 168037,
+          "impresiones": 54536,
+          "conv": 17,
+          "inter": 9986,
+          "clics": 2975,
           "campanas": [
             {
               "nombre": "WhatsApp · operación en orden · dic 2026",
-              "gasto": 58701,
-              "impresiones": 4183,
+              "gasto": 75333,
+              "impresiones": 5745,
               "resultadoTipo": "conversaciones",
-              "resultado": 15,
-              "costoResultado": 3913
+              "resultado": 17,
+              "costoResultado": 4431
             },
             {
               "nombre": "Precotizador · nov 2026",
-              "gasto": 44941,
-              "impresiones": 9871,
+              "gasto": 49436,
+              "impresiones": 10856,
               "resultadoTipo": "clics",
-              "resultado": 1717,
+              "resultado": 1898,
               "costoResultado": 26
             },
             {
               "nombre": "Puedes vender más / costos · Julio–Agosto",
-              "gasto": 27906,
-              "impresiones": 19761,
+              "gasto": 31120,
+              "impresiones": 22366,
               "resultadoTipo": "clics",
-              "resultado": 633,
+              "resultado": 706,
               "costoResultado": 44
             },
             {
               "nombre": "Tiendanube · integración · Sep 2026",
-              "gasto": 10641,
-              "impresiones": 13487,
+              "gasto": 12148,
+              "impresiones": 15569,
               "resultadoTipo": "clics",
-              "resultado": 265,
-              "costoResultado": 40
+              "resultado": 298,
+              "costoResultado": 41
             }
           ]
         }
@@ -1149,21 +1149,21 @@
     }
   },
   "desde": "2026-01-01",
-  "hasta": "2026-12-07",
+  "hasta": "2026-12-08",
   "ytd": {
-    "alcance": 834606,
-    "gasto": 4851436,
-    "impresiones": 2020811,
-    "conv": 1553,
-    "inter": 176003,
-    "clics": 58257,
+    "alcance": 835507,
+    "gasto": 4877284,
+    "impresiones": 2028045,
+    "conv": 1555,
+    "inter": 177165,
+    "clics": 58560,
     "campanas": [
       {
         "nombre": "Puedes vender más / costos · Julio–Agosto",
-        "gasto": 1128721,
-        "impresiones": 570509,
+        "gasto": 1131935,
+        "impresiones": 573114,
         "resultadoTipo": "clics",
-        "resultado": 22582,
+        "resultado": 22655,
         "costoResultado": 50
       },
       {
@@ -1192,10 +1192,10 @@
       },
       {
         "nombre": "Precotizador · nov 2026",
-        "gasto": 364591,
-        "impresiones": 141831,
+        "gasto": 369086,
+        "impresiones": 142816,
         "resultadoTipo": "clics",
-        "resultado": 13662,
+        "resultado": 13843,
         "costoResultado": 27
       },
       {
@@ -1232,10 +1232,10 @@
       },
       {
         "nombre": "Tiendanube · integración · Sep 2026",
-        "gasto": 113612,
-        "impresiones": 145332,
+        "gasto": 115119,
+        "impresiones": 147414,
         "resultadoTipo": "clics",
-        "resultado": 2663,
+        "resultado": 2696,
         "costoResultado": 43
       },
       {
@@ -1253,6 +1253,14 @@
         "resultadoTipo": "conversaciones",
         "resultado": 11,
         "costoResultado": 7235
+      },
+      {
+        "nombre": "WhatsApp · operación en orden · dic 2026",
+        "gasto": 75333,
+        "impresiones": 5745,
+        "resultadoTipo": "conversaciones",
+        "resultado": 17,
+        "costoResultado": 4431
       },
       {
         "nombre": "Publicación de Instagram: La automatización...",
@@ -1277,14 +1285,6 @@
         "resultadoTipo": "conversaciones",
         "resultado": 24,
         "costoResultado": 2666
-      },
-      {
-        "nombre": "WhatsApp · operación en orden · dic 2026",
-        "gasto": 58701,
-        "impresiones": 4183,
-        "resultadoTipo": "conversaciones",
-        "resultado": 15,
-        "costoResultado": 3913
       },
       {
         "nombre": "Publicación: \"Reserva tu demo. Link en bio. #erp #importaciones\"",
@@ -1874,46 +1874,46 @@
       "key": "dic",
       "mes": 12,
       "desde": "2026-12-01",
-      "hasta": "2026-12-07",
+      "hasta": "2026-12-08",
       "parcial": true,
-      "alcance": 31567,
-      "gasto": 142189,
-      "impresiones": 47302,
-      "conv": 15,
-      "inter": 8824,
-      "clics": 2672,
+      "alcance": 36420,
+      "gasto": 168037,
+      "impresiones": 54536,
+      "conv": 17,
+      "inter": 9986,
+      "clics": 2975,
       "campanas": [
         {
           "nombre": "WhatsApp · operación en orden · dic 2026",
-          "gasto": 58701,
-          "impresiones": 4183,
+          "gasto": 75333,
+          "impresiones": 5745,
           "resultadoTipo": "conversaciones",
-          "resultado": 15,
-          "costoResultado": 3913
+          "resultado": 17,
+          "costoResultado": 4431
         },
         {
           "nombre": "Precotizador · nov 2026",
-          "gasto": 44941,
-          "impresiones": 9871,
+          "gasto": 49436,
+          "impresiones": 10856,
           "resultadoTipo": "clics",
-          "resultado": 1717,
+          "resultado": 1898,
           "costoResultado": 26
         },
         {
           "nombre": "Puedes vender más / costos · Julio–Agosto",
-          "gasto": 27906,
-          "impresiones": 19761,
+          "gasto": 31120,
+          "impresiones": 22366,
           "resultadoTipo": "clics",
-          "resultado": 633,
+          "resultado": 706,
           "costoResultado": 44
         },
         {
           "nombre": "Tiendanube · integración · Sep 2026",
-          "gasto": 10641,
-          "impresiones": 13487,
+          "gasto": 12148,
+          "impresiones": 15569,
           "resultadoTipo": "clics",
-          "resultado": 265,
-          "costoResultado": 40
+          "resultado": 298,
+          "costoResultado": 41
         }
       ]
     }
