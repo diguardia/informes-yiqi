@@ -50,11 +50,28 @@ jobs:
       - name: ¿Toca armar hoy?
         id: toca
         run: |
-          if [ "${{ github.event_name }}" = "workflow_run" ] && [ "$(date -u +%d)" != "01" ]; then
+          if [ "${{ github.event_name }}" != "workflow_run" ] || [ "$(date -u +%d)" = "01" ]; then
+            echo "si=si" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.run_attempt }}" -gt 1 ]; then
+            # Una re-corrida conserva el evento original, asi que caia aca y el
+            # job terminaba en verde sin armar nada: el tilde mentia (corrida
+            # #73, 08/12/2026, 7 segundos). Si alguien la re-corre a proposito,
+            # que falle y lo diga.
+            {
+              echo "### No se armo ningun reporte"
+              echo ""
+              echo "Hoy es dia $(date -u +%d) y la cadena con Meta solo arma el dia 1."
+              echo "Una re-corrida conserva el evento original, por eso cae aca."
+              echo ""
+              echo "Para armar un mes a mano: **Run workflow**, con el mes en \`mes\` (AAAA-MM)."
+            } >> "$GITHUB_STEP_SUMMARY"
+            echo "Re-corrida fuera del dia 1: no arma nada. Usá Run workflow con el mes." >&2
+            exit 1
+          else
+            # Corrida encadenada de un dia cualquiera: saltear en silencio, es
+            # una por noche y no es un error.
             echo "si=no" >> "$GITHUB_OUTPUT"
             echo "Hoy no es día 1: nada que armar."
-          else
-            echo "si=si" >> "$GITHUB_OUTPUT"
           fi
 
       - uses: actions/checkout@v4
