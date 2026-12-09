@@ -2805,10 +2805,11 @@
         </button>
         <div class="ds-picker period-picker" id="mes-picker" data-ds-picker>
           <button type="button" class="ds-picker-toggle" aria-haspopup="listbox" aria-expanded="false" aria-label="Mes del resumen">
-            <span class="ds-picker-value">Octubre 2026</span><svg class="ds-picker-chev" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            <span class="ds-picker-value">Noviembre 2026</span><svg class="ds-picker-chev" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <div class="ds-picker-menu" role="listbox" aria-label="Mes del resumen" hidden>
-            <button type="button" class="ds-picker-option is-active" role="option" data-value="oct" aria-selected="true">Octubre 2026</button>
+            <button type="button" class="ds-picker-option is-active" role="option" data-value="nov" aria-selected="true">Noviembre 2026</button>
+            <button type="button" class="ds-picker-option" role="option" data-value="oct" aria-selected="false">Octubre 2026</button>
             <button type="button" class="ds-picker-option" role="option" data-value="sep" aria-selected="false">Septiembre 2026</button>
             <button type="button" class="ds-picker-option" role="option" data-value="ago" aria-selected="false">Agosto 2026</button>
           </div>
@@ -3158,6 +3159,103 @@
           'Actualizar las 4 oportunidades vencidas y cargar abono e implementación en las oportunidades abiertas: hoy solo Centro de Distribución Sur los tiene.',
         ],
       },
+      nov: {
+        /* Mes cerrado. Cada cifra sale de una fuente consultada el 09/12:
+           Meta de data/meta.json (corte 01-30/11, sincronizado el 08/12), el
+           CRM del conector YiQi consultado en vivo (6 ONs por fecha de
+           creacion, 2 concretadas por fecha de concrecion, 6 cotizaciones por
+           fecha de envio) y el sitio del export de Clarity
+           data/clarity/clarity-2026-11.csv, copiado a mano del panel el 02/12
+           porque el export a CSV falla. Los frentes de Piezas, Campana,
+           Alianzas, Marketplace, Design System y Ayuda no estan: salen de la
+           grilla y la bitacora, que no se consultaron en esta sesion. Lo que
+           no tiene fuente no entra. */
+        kpis: [
+          { l: 'Invertido en pauta',  v: '$503.533', d: '$3.533 sobre el tope de $500.000 \u00b7 $40.060 menos que octubre',  href: '#resumen' },
+          { l: 'Alcance',             v: '158.467',  d: '301.461 impresiones \u00b7 15.779 clics',                            href: '#resumen' },
+          { l: 'Conversaciones',      v: '14',       d: 'contra 260 en octubre: Mensajes IG pas\u00f3 de $221.325 a $11.019', href: '#resumen' },
+          { l: 'ONs nuevas',          v: '6',        d: 'ninguna de Instagram ni de Meta, por cuarto mes seguido',             href: '#funnel' },
+          { l: 'Concretadas',         v: '2',        d: 'Silvestre Blousson y Centro de Distribuci\u00f3n Sur \u00b7 $1.397.235' },
+        ],
+        claves: [
+          'La pauta se mud\u00f3 al precotizador: $319.650 de los $503.533 del mes, 11.945 clics a $27, el clic m\u00e1s barato del a\u00f1o. El traslado funcion\u00f3 en tr\u00e1fico y no en consultas: el precotizador fue la p\u00e1gina m\u00e1s vista del mes con 1.856 sesiones y la home cay\u00f3 a 516, pero de esos 11.945 clics entr\u00f3 una sola consulta, el 24/11, y se descart\u00f3.',
+          'Las conversaciones cayeron de 260 a 14 porque se apag\u00f3 la campa\u00f1a que las tra\u00eda: Mensajes IG pas\u00f3 de $221.325 a $11.019. El costo por conversaci\u00f3n casi no se movi\u00f3, de $855 a $787, as\u00ed que la ca\u00edda es de presupuesto y no de rendimiento.',
+          'Las 6 ONs nuevas son 3 de clientes actuales, 1 del precotizador, 1 del mailing de vantig.ai y 1 de ChatGPT. Ninguna de Meta, por cuarto mes seguido. Las 2 concretadas del mes, $1.397.235, son las dos de clientes actuales.',
+        ],
+        frentes: [
+          { n: 'Pauta', href: '#resumen', items: [
+            { t: '**$503.533 invertidos**, $3.533 arriba del tope mensual de $500.000 y $40.060 menos que octubre. Cuatro campa\u00f1as: \u00abPrecotizador \u00b7 nov 2026\u00bb $319.650, \u00abPuedes vender m\u00e1s / costos\u00bb $126.344, \u00abTiendanube \u00b7 integraci\u00f3n\u00bb $46.520 y \u00abMensajes IG \u00b7 placas\u00bb $11.019' },
+            { t: '**El precotizador se llev\u00f3 el 63 % del presupuesto:** 11.945 clics a $27, el clic m\u00e1s barato del a\u00f1o, y una sola consulta en todo el mes', href: '#anuncios' },
+            { t: '**Mensajes IG qued\u00f3 en $11.019:** 14 conversaciones a $787, contra 259 a $855 en octubre. Es la \u00fanica campa\u00f1a que vino dejando conversaciones y es la que se apag\u00f3' },
+            { t: '**Tiendanube sostuvo $46.520** y 1.096 clics a $42; su p\u00e1gina fue la segunda del mes con 850 sesiones', href: '#anuncios' },
+            { t: '**El alcance subi\u00f3 a 158.467** contra 126.263 en octubre, con 301.461 impresiones y 15.779 clics: se compr\u00f3 m\u00e1s gente por menos plata, pero m\u00e1s lejos de la conversaci\u00f3n' },
+          ] },
+          { n: 'Comercial', href: '#funnel', items: [
+            { t: '**6 ONs nuevas**, la mitad que en octubre: 3 de cliente actual (el curso de IA y la app de Haras La Nora de Silvestre Blousson, y un desarrollo de Centro de Distribuci\u00f3n Sur), 1 del precotizador, 1 del mailing de vantig.ai y 1 de ChatGPT' },
+            { t: '**2 concretadas por $1.397.235:** Silvestre Blousson el 24/11 por $972.720 y Centro de Distribuci\u00f3n Sur el 04/11 por $424.515. Las dos son de clientes actuales' },
+            { t: '**6 cotizaciones enviadas:** 3 aprobadas (1498.2, 1573.1 y 1574.1, $1.752.390 de implementaci\u00f3n) y 3 vencidas sin respuesta (1569.1, 1571.1 y 1572.1, $4.898.172 entre las tres)' },
+            { t: '**Las tres que vencieron salieron el mismo d\u00eda**, el 05/11, y vencieron dentro del mes siguiente: Susy Marroquiner\u00eda $2.874.917, Medic Tools $1.789.590 y una tercera por $233.665' },
+            { t: '**3 consultas en el mes**, contra 18 en octubre: Tu Mejor Sommier por la web el 25/11, Trade Box por el mailing el 16/11 y una del precotizador el 24/11 que se descart\u00f3' },
+            { t: '**Las oportunidades grandes sin cotizaci\u00f3n viva siguen sin cotizar:** Avelia y Apolo Outdoor se desestimaron el 09/12 por falta de respuesta; Sin tab\u00fa, Alien Tech y LATCAU siguen En Curso con la cotizaci\u00f3n vencida, $15,0 MM entre las tres', href: '#funnel' },
+          ] },
+          { n: 'El sitio por dentro', c: '3.396', items: [
+            { t: '**La home dej\u00f3 de ser la p\u00e1gina m\u00e1s vista:** el precotizador se llev\u00f3 1.856 sesiones y la home 516. Es el primer mes en que no encabeza' },
+            { t: '**Se mira menos y se mira entero:** el scroll subi\u00f3 de 15,8 % a 63,1 % y las p\u00e1ginas por sesi\u00f3n bajaron de 1,19 a 1,11, con 11 segundos activos contra 17 en octubre' },
+            { t: '**El origen se dio vuelta otra vez:** Instagram volvi\u00f3 al primer lugar con 1.557 sesiones y Facebook qued\u00f3 en 1.276, al rev\u00e9s que en octubre' },
+            { t: '**12 sesiones con clic en Contacto**, contra 8 en octubre, sobre 2.833 sesiones de Instagram y Facebook' },
+          ] },
+        ],
+        clarity: {
+          /* Clarity 01-30/11/2026, en data/clarity/clarity-2026-11.csv,
+             copiado a mano del panel el 02/12 porque el export a CSV falla
+             (error useLocation). Los referrers suman 3.013 de 3.396 sesiones:
+             el resto entra sin referente. Facebook junta m.facebook.com 1.168,
+             l.facebook.com 103 y facebook.com 5. Apex y www son la misma
+             pagina servida por dos hosts, asi que se suman: precotizador =
+             1.505 + 351; home = 334 + 141 + 26 + 15 (index.html). */
+          origen: [
+            ['Instagram', 1557], ['Facebook', 1276], ['Sitio propio', 98],
+            ['Google', 71], ['Otros', 11],
+          ],
+          eventos: [
+            ['Outbound click', 96], ['Login', 57], ['Contact us', 12],
+            ['Book', 2], ['Order success', 1],
+          ],
+          stats: [
+            ['3.396', 'sesiones'], ['3.170', 'usuarios'],
+            ['1,11', 'p\u00e1ginas por sesi\u00f3n'], ['11 s', 'activos de 78'],
+          ],
+          claves: 'El precotizador se comi\u00f3 el tr\u00e1fico de la home \u2014 1.856 sesiones contra 516 \u2014 y la gente lo lee entero: 63,1 % de scroll contra 15,8 % en octubre. Lo que no hizo fue dejar consultas: una sola en el mes.',
+          pie: 'Rage clicks 0,03 % \u00b7 dead clicks 0,74 % \u00b7 quick backs 0,91 % \u00b7 581 sesiones de bots excluidas \u00b7 Microsoft Clarity registra cada visita a yiqi.com.ar',
+          paginas: [
+            ['Precotizador', 1856], ['Tiendanube', 850], ['Home', 516],
+            ['iA Ready', 58], ['Ficha de app', 29], ['Contacto', 26],
+          ],
+        },
+        recurrente: [
+          { t: 'Pauta', d: 'leer la cuenta todos los d\u00edas; decidir qu\u00e9 se pausa, qu\u00e9 se escala y cu\u00e1ndo' },
+          { t: 'Mensajes', d: 'atender Instagram y Facebook: responder, calificar, derivar o cerrar' },
+          { t: 'Consultor\u00eda', d: 'convocatoria, recordatorio, resumen y minuta cada quince d\u00edas' },
+          { t: 'Desarrolladores externos', d: 'qui\u00e9n est\u00e1 en qu\u00e9 punto, qu\u00e9 le falta, qui\u00e9n le debe una respuesta' },
+          { t: 'Leads', d: 'informe de preventa y landing por lead; respuesta a consultas con template' },
+          { t: 'Sitio', d: 'SEO, Open Graph, sitemap, redirecciones, fichas de apps y partners' },
+          { t: 'Design System', d: 'cada versi\u00f3n, changelog, cat\u00e1logo, showcase; avisar a quien lo consume' },
+          { t: 'Informes', d: 'comercial.html vivo, panel gerencial, competencia' },
+          { t: 'Documentaci\u00f3n', d: 'proyecto, convenciones, referencias, estado de avance' },
+        ],
+        decidir: [
+          { t: '**Qu\u00e9 se hace con el precotizador:** se llev\u00f3 el 63 % del presupuesto del mes y dej\u00f3 una consulta. O se mide por consultas y no por clics, o se corta.', href: '#anuncios' },
+          { t: '**Las tres oportunidades grandes sin cotizaci\u00f3n viva**, $15,0 MM: Sin tab\u00fa y Alien Tech necesitan contacto antes de recotizar, LATCAU se recotiza directo por ser cliente activo. Falta la fecha de cada una.', href: '#funnel' },
+          { t: '**Cargar abono e implementaci\u00f3n al pasar una oportunidad a \u00abPresupuesto enviado\u00bb:** hoy se cargan reci\u00e9n al confirmar, as\u00ed que el pipeline abierto no separa lo que entra una vez de lo que entra todos los meses.', href: '#funnel' },
+        ],
+        sigue: [
+          'Devolverle presupuesto a Mensajes IG: es lo \u00fanico con un costo por resultado que se sostiene, $787 la conversaci\u00f3n contra $855 en octubre.',
+          'Medir el precotizador por consultas y no por clics. Un clic a $27 que no deja consulta no vale nada, y en noviembre fueron 11.945 por una.',
+          'Seguimiento entre el env\u00edo y el vencimiento de las cotizaciones: las tres del 05/11 vencieron sin respuesta, $4.898.172 entre las tres.',
+          'Pedirle a Javier su lista de reuniones de noviembre: la del mes anterior no cerr\u00f3 contra el calendario y qued\u00f3 sin confirmar.',
+          'Correr la sincronizaci\u00f3n del CRM: dej\u00f3 de actualizar el 02/12 porque el usuario de la API qued\u00f3 en el esquema 29 (ERP Demo). El script ya fija el 23 desde el 09/12, falta la corrida.',
+        ],
+      },
     };
 
     const MES_ICONOS = {
@@ -3279,7 +3377,7 @@
        llamadas no dibujan: si dibujaran, la animacion ya habria corrido
        cuando el lector llega y ademas se veria redibujar al pasar. */
     let MES_GRAF_VISTO = false;
-    let MES_ACTIVO = 'oct';
+    let MES_ACTIVO = 'nov';
     const MES_NOMBRE = { ene:'Enero', feb:'Febrero', mar:'Marzo', abr:'Abril', may:'Mayo', jun:'Junio', jul:'Julio', ago:'Agosto', sep:'Septiembre', oct:'Octubre', nov:'Noviembre', dic:'Diciembre' };
 
     /* Texto plano del mes, en markdown, con la misma estructura que
@@ -3431,7 +3529,7 @@
 
     }
 
-    mesRender('oct');
+    mesRender('nov');
     (function () {
       const pk = document.getElementById('mes-picker');
       if (pk) pk.addEventListener('ds-picker:change', e => { MES_ACTIVO = e.detail.value; mesRender(e.detail.value); });
