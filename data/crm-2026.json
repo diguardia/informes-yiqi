@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02",
+ "generado": "2026-12-09",
  "fuentes": [
   "API CONSULTA_COMERCIAL",
   "API COTIZACION_COMERCIAL",
@@ -1094,10 +1094,10 @@
      "CACE": 1
     },
     "estado": {
+     "Desestimada": 5,
      "Concretada": 4,
-     "Desestimada": 4,
-     "En Curso": 2,
-     "Hibernando": 2
+     "Hibernando": 2,
+     "En Curso": 1
     },
     "detalle": [
      {
@@ -2570,9 +2570,10 @@
      "ChatGPT / IA": 1
     },
     "estado": {
-     "En Curso": 4,
+     "En Curso": 3,
      "Concretada": 1,
-     "Confirmada": 1
+     "Confirmada": 1,
+     "Presupuesto enviado": 1
     },
     "detalle": [
      {
@@ -2580,7 +2581,7 @@
       "fecha": "2026-11-25 09:06",
       "empresa": "TU MEJOR SOMMIER",
       "origen": "ChatGPT / IA",
-      "titulo": "YiQi ERP - TU MEJOR SOMMIER",
+      "titulo": "YiQi ERP",
       "id": 37774
      },
      {
@@ -2687,23 +2688,126 @@
      }
     ]
    }
+  },
+  "2026-12": {
+   "consultas": {
+    "total": 5,
+    "origen": {
+     "Precotizador web": 3,
+     "web": 2
+    },
+    "detalle": [
+     {
+      "f": "09/12",
+      "cliente": "Sin cliente",
+      "contacto": "",
+      "origen": "Precotizador web"
+     },
+     {
+      "f": "09/12",
+      "cliente": "TEST",
+      "contacto": "Sebastián Menéndez",
+      "origen": "web"
+     },
+     {
+      "f": "09/12",
+      "cliente": "TEST",
+      "contacto": "Andrés",
+      "origen": "Precotizador web"
+     },
+     {
+      "f": "09/12",
+      "cliente": "TEST",
+      "contacto": "TEST",
+      "origen": "Precotizador web"
+     },
+     {
+      "f": "02/12",
+      "cliente": "X plor (TRAVEL X S.R.L.)",
+      "contacto": "Jonathan Sutton Dabbah",
+      "origen": "web"
+     }
+    ]
+   },
+   "ons": {
+    "total": 3,
+    "origen": {
+     "Precotizador web": 2,
+     "Sin origen": 1
+    },
+    "estado": {
+     "Esperando contacto inicial": 2,
+     "Desestimada": 1
+    },
+    "detalle": [
+     {
+      "f": "09/12",
+      "fecha": "2026-12-09 13:32",
+      "empresa": "TEST",
+      "origen": "Precotizador web",
+      "titulo": "YiQi ERP - TEST",
+      "id": 37782
+     },
+     {
+      "f": "09/12",
+      "fecha": "2026-12-09 13:22",
+      "empresa": "TEST",
+      "origen": "Precotizador web",
+      "titulo": "YiQi ERP - TEST",
+      "id": 37781
+     },
+     {
+      "f": "02/12",
+      "fecha": "2026-12-02 12:46",
+      "empresa": "X plor (TRAVEL X S.R.L.)",
+      "origen": "Sin origen",
+      "titulo": "YiQi ERP - X plor (TRAVEL X S.R.L.)",
+      "id": 37776
+     }
+    ]
+   },
+   "cotizaciones": {
+    "emitidas": 1,
+    "estado": {
+     "En preparación": 1
+    },
+    "enviadas": 0,
+    "aprobadas": {
+     "n": 0,
+     "neto_impl": 0.0,
+     "neto_sop": null
+    },
+    "detalle": [
+     {
+      "f": "02/12",
+      "nro": "1575.1",
+      "estado": "En preparación"
+     }
+    ]
+   },
+   "concretadas": {
+    "n": 0,
+    "importe": 0.0,
+    "detalle": []
+   }
   }
  },
  "historico": {
-  "total": 4457,
+  "total": 4460,
   "desde": "2014-11-28",
   "estado": {
-   "Desestimada": 2489,
+   "Desestimada": 2492,
    "Hibernando": 1418,
    "Concretada": 465,
-   "En Curso": 36,
+   "En Curso": 33,
    "Presentación enviada": 19,
    "Confirmada": 14,
    "Vencida": 10,
+   "Presupuesto enviado": 4,
    "Esperando presupuesto": 3,
-   "Presupuesto enviado": 3
+   "Esperando contacto inicial": 2
   },
-  "enCursoNuevas": 35,
+  "enCursoNuevas": 33,
   "enCursoViejas": 0
  },
  "series": {
@@ -2730,7 +2834,8 @@
    "2026-08": 16,
    "2026-09": 8,
    "2026-10": 11,
-   "2026-11": 6
+   "2026-11": 6,
+   "2026-12": 3
   },
   "cotiz_enviadas": {
    "2025-07": 10,
