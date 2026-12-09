@@ -38,6 +38,13 @@ BASE = os.environ.get('YIQI_API_BASE', 'https://api.yiqi.com.ar')
 ANIOS = 2
 ENTIDAD = 'OPORTUNIDAD_DE_NEGOC'
 ESTADO_ORIGEN = 'En Curso'
+
+# Esquema fijo. GetLoginInformation devuelve el esquema ACTIVO del usuario de
+# la API, no el del CRM: si alguien lo deja en otro (el 02/12/2026 quedo en el
+# 29, ERP Demo), todas las consultas fallan con 400 "Column ... not found".
+# El informe comercial sale siempre del 23, asi que se fija aca y el activo
+# solo se informa.
+ESQUEMA = int(os.environ.get('YIQI_API_SCHEMA') or 23)
 ESTADO_DESTINO = 'Hibernando'
 LOTE = 200   # ids por llamada a ChangeStateMultiple
 
@@ -77,7 +84,11 @@ def login():
               {'grant_type': 'password', 'username': usuario, 'password': clave}, form=True)
     h = {'Authorization': 'Bearer ' + t['access_token']}
     info = _http('GET', BASE + '/api/accountapi/GetLoginInformation', headers=h)
-    return h, int(info['schemaId'])
+    activo = int(info['schemaId'])
+    if activo != ESQUEMA:
+        print('aviso: el esquema activo del usuario es %d (%s); se opera sobre el %d'
+              % (activo, info.get('schemaName'), ESQUEMA))
+    return h, ESQUEMA
 
 
 def query(h, sid, entidad, columnas, filtros=None):
