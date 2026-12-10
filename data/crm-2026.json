@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09",
+ "generado": "2026-12-10",
  "fuentes": [
   "API CONSULTA_COMERCIAL",
   "API COTIZACION_COMERCIAL",
@@ -2691,36 +2691,11 @@
   },
   "2026-12": {
    "consultas": {
-    "total": 5,
+    "total": 1,
     "origen": {
-     "Precotizador web": 3,
-     "web": 2
+     "web": 1
     },
     "detalle": [
-     {
-      "f": "09/12",
-      "cliente": "Sin cliente",
-      "contacto": "",
-      "origen": "Precotizador web"
-     },
-     {
-      "f": "09/12",
-      "cliente": "TEST",
-      "contacto": "Sebastián Menéndez",
-      "origen": "web"
-     },
-     {
-      "f": "09/12",
-      "cliente": "TEST",
-      "contacto": "Andrés",
-      "origen": "Precotizador web"
-     },
-     {
-      "f": "09/12",
-      "cliente": "TEST",
-      "contacto": "TEST",
-      "origen": "Precotizador web"
-     },
      {
       "f": "02/12",
       "cliente": "X plor (TRAVEL X S.R.L.)",
@@ -2730,31 +2705,39 @@
     ]
    },
    "ons": {
-    "total": 3,
+    "total": 4,
     "origen": {
-     "Precotizador web": 2,
+     "CLIENTE": 3,
      "Sin origen": 1
     },
     "estado": {
-     "Esperando contacto inicial": 2,
+     "Esperando contacto inicial": 3,
      "Desestimada": 1
     },
     "detalle": [
      {
       "f": "09/12",
-      "fecha": "2026-12-09 13:32",
-      "empresa": "TEST",
-      "origen": "Precotizador web",
-      "titulo": "YiQi ERP - TEST",
-      "id": 37782
+      "fecha": "2026-12-09 17:48",
+      "empresa": "Silvestre Blousson",
+      "origen": "CLIENTE",
+      "titulo": "Capacitación IA - Visitas presenciales",
+      "id": 37785
      },
      {
       "f": "09/12",
-      "fecha": "2026-12-09 13:22",
-      "empresa": "TEST",
-      "origen": "Precotizador web",
-      "titulo": "YiQi ERP - TEST",
-      "id": 37781
+      "fecha": "2026-12-09 17:48",
+      "empresa": "Silvestre Blousson",
+      "origen": "CLIENTE",
+      "titulo": "YiQi ERP - Uruguay",
+      "id": 37784
+     },
+     {
+      "f": "09/12",
+      "fecha": "2026-12-09 17:48",
+      "empresa": "Silvestre Blousson",
+      "origen": "CLIENTE",
+      "titulo": "YiQi ERP - Fundación",
+      "id": 37783
      },
      {
       "f": "02/12",
@@ -2767,9 +2750,9 @@
     ]
    },
    "cotizaciones": {
-    "emitidas": 1,
+    "emitidas": 4,
     "estado": {
-     "En preparación": 1
+     "En preparación": 4
     },
     "enviadas": 0,
     "aprobadas": {
@@ -2778,6 +2761,21 @@
      "neto_sop": null
     },
     "detalle": [
+     {
+      "f": "09/12",
+      "nro": "1578.1",
+      "estado": "En preparación"
+     },
+     {
+      "f": "09/12",
+      "nro": "1577.1",
+      "estado": "En preparación"
+     },
+     {
+      "f": "09/12",
+      "nro": "1576.1",
+      "estado": "En preparación"
+     },
      {
       "f": "02/12",
       "nro": "1575.1",
@@ -2793,7 +2791,7 @@
   }
  },
  "historico": {
-  "total": 4460,
+  "total": 4461,
   "desde": "2014-11-28",
   "estado": {
    "Desestimada": 2492,
@@ -2805,7 +2803,7 @@
    "Vencida": 10,
    "Presupuesto enviado": 4,
    "Esperando presupuesto": 3,
-   "Esperando contacto inicial": 2
+   "Esperando contacto inicial": 3
   },
   "enCursoNuevas": 33,
   "enCursoViejas": 0
@@ -2835,7 +2833,7 @@
    "2026-09": 8,
    "2026-10": 11,
    "2026-11": 6,
-   "2026-12": 3
+   "2026-12": 4
   },
   "cotiz_enviadas": {
    "2025-07": 10,
