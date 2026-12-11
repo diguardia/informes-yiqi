@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10",
+ "generado": "2026-12-11",
  "fuentes": [
   "API CONSULTA_COMERCIAL",
   "API COTIZACION_COMERCIAL",
@@ -2691,11 +2691,18 @@
   },
   "2026-12": {
    "consultas": {
-    "total": 1,
+    "total": 2,
     "origen": {
-     "web": 1
+     "web": 1,
+     "Precotizador web": 1
     },
     "detalle": [
+     {
+      "f": "09/12",
+      "cliente": "muebles de pino ml",
+      "contacto": "Oscar Ariel Acosta",
+      "origen": "Precotizador web"
+     },
      {
       "f": "02/12",
       "cliente": "X plor (TRAVEL X S.R.L.)",
@@ -2705,16 +2712,25 @@
     ]
    },
    "ons": {
-    "total": 4,
+    "total": 5,
     "origen": {
      "CLIENTE": 3,
-     "Sin origen": 1
+     "Sin origen": 1,
+     "ChatGPT": 1
     },
     "estado": {
-     "Esperando contacto inicial": 3,
+     "Esperando contacto inicial": 4,
      "Desestimada": 1
     },
     "detalle": [
+     {
+      "f": "09/12",
+      "fecha": "2026-12-09 22:34",
+      "empresa": "muebles de pino ml",
+      "origen": "ChatGPT",
+      "titulo": "YiQi ERP - muebles de pino ml",
+      "id": 37786
+     },
      {
       "f": "09/12",
       "fecha": "2026-12-09 17:48",
@@ -2791,7 +2807,7 @@
   }
  },
  "historico": {
-  "total": 4461,
+  "total": 4462,
   "desde": "2014-11-28",
   "estado": {
    "Desestimada": 2492,
@@ -2802,8 +2818,8 @@
    "Confirmada": 14,
    "Vencida": 10,
    "Presupuesto enviado": 4,
-   "Esperando presupuesto": 3,
-   "Esperando contacto inicial": 3
+   "Esperando contacto inicial": 4,
+   "Esperando presupuesto": 3
   },
   "enCursoNuevas": 33,
   "enCursoViejas": 0
@@ -2833,7 +2849,7 @@
    "2026-09": 8,
    "2026-10": 11,
    "2026-11": 6,
-   "2026-12": 4
+   "2026-12": 5
   },
   "cotiz_enviadas": {
    "2025-07": 10,
