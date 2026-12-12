@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11",
+ "generado": "2026-12-12",
  "fuentes": [
   "API CONSULTA_COMERCIAL",
   "API COTIZACION_COMERCIAL",
@@ -2571,8 +2571,7 @@
     },
     "estado": {
      "En Curso": 3,
-     "Concretada": 1,
-     "Confirmada": 1,
+     "Concretada": 2,
      "Presupuesto enviado": 1
     },
     "detalle": [
@@ -2712,17 +2711,34 @@
     ]
    },
    "ons": {
-    "total": 5,
+    "total": 7,
     "origen": {
-     "CLIENTE": 3,
+     "CLIENTE": 5,
      "Sin origen": 1,
      "ChatGPT": 1
     },
     "estado": {
-     "Esperando contacto inicial": 4,
+     "Presupuesto enviado": 4,
+     "En Curso": 2,
      "Desestimada": 1
     },
     "detalle": [
+     {
+      "f": "11/12",
+      "fecha": "2026-12-11 14:49",
+      "empresa": "Centro de Distribución Sur",
+      "origen": "CLIENTE",
+      "titulo": "YiQi ERP - Ticket - 36580 CentroDeDistribuciónSur",
+      "id": 37788
+     },
+     {
+      "f": "11/12",
+      "fecha": "2026-12-11 12:19",
+      "empresa": "ECOSAN",
+      "origen": "CLIENTE",
+      "titulo": "YiQi ERP - Servicio dedicado",
+      "id": 37787
+     },
      {
       "f": "09/12",
       "fecha": "2026-12-09 22:34",
@@ -2766,11 +2782,11 @@
     ]
    },
    "cotizaciones": {
-    "emitidas": 4,
+    "emitidas": 6,
     "estado": {
-     "En preparación": 4
+     "Enviada": 6
     },
-    "enviadas": 0,
+    "enviadas": 6,
     "aprobadas": {
      "n": 0,
      "neto_impl": 0.0,
@@ -2778,50 +2794,68 @@
     },
     "detalle": [
      {
-      "f": "09/12",
-      "nro": "1578.1",
-      "estado": "En preparación"
+      "f": "11/12",
+      "nro": "1580.1",
+      "estado": "Enviada"
+     },
+     {
+      "f": "11/12",
+      "nro": "1579.1",
+      "estado": "Enviada"
      },
      {
       "f": "09/12",
-      "nro": "1577.1",
-      "estado": "En preparación"
+      "nro": "1578.1",
+      "estado": "Enviada"
      },
      {
       "f": "09/12",
       "nro": "1576.1",
-      "estado": "En preparación"
+      "estado": "Enviada"
+     },
+     {
+      "f": "09/12",
+      "nro": "1577.1",
+      "estado": "Enviada"
      },
      {
       "f": "02/12",
       "nro": "1575.1",
-      "estado": "En preparación"
+      "estado": "Enviada"
      }
     ]
    },
    "concretadas": {
-    "n": 0,
-    "importe": 0.0,
-    "detalle": []
+    "n": 1,
+    "importe": 255450.0,
+    "detalle": [
+     {
+      "f": "11/12",
+      "fecha": "2026-12-11 11:03",
+      "empresa": "Centro de Distribución Sur",
+      "origen": "CLIENTE",
+      "importe": 255450.0,
+      "anticipo": 0.0
+     }
+    ]
    }
   }
  },
  "historico": {
-  "total": 4462,
+  "total": 4464,
   "desde": "2014-11-28",
   "estado": {
    "Desestimada": 2492,
    "Hibernando": 1418,
-   "Concretada": 465,
-   "En Curso": 33,
+   "Concretada": 466,
+   "En Curso": 35,
    "Presentación enviada": 19,
-   "Confirmada": 14,
+   "Confirmada": 13,
    "Vencida": 10,
-   "Presupuesto enviado": 4,
-   "Esperando contacto inicial": 4,
+   "Presupuesto enviado": 8,
    "Esperando presupuesto": 3
   },
-  "enCursoNuevas": 33,
+  "enCursoNuevas": 35,
   "enCursoViejas": 0
  },
  "series": {
@@ -2849,7 +2883,7 @@
    "2026-09": 8,
    "2026-10": 11,
    "2026-11": 6,
-   "2026-12": 5
+   "2026-12": 7
   },
   "cotiz_enviadas": {
    "2025-07": 10,
@@ -2868,7 +2902,8 @@
    "2026-08": 7,
    "2026-09": 8,
    "2026-10": 4,
-   "2026-11": 6
+   "2026-11": 6,
+   "2026-12": 6
   },
   "cotiz_aprobadas": {
    "2025-07": {
