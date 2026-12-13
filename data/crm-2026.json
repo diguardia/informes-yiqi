@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12",
+ "generado": "2026-12-13",
  "fuentes": [
   "API CONSULTA_COMERCIAL",
   "API COTIZACION_COMERCIAL",
@@ -2690,12 +2690,18 @@
   },
   "2026-12": {
    "consultas": {
-    "total": 2,
+    "total": 3,
     "origen": {
-     "web": 1,
+     "web": 2,
      "Precotizador web": 1
     },
     "detalle": [
+     {
+      "f": "12/12",
+      "cliente": "XaQYtpJILMsdtwmsVZyo",
+      "contacto": "DahsUMjbevcdxhuAtekW QhjNAjPOfLmadzlAxzIgEG",
+      "origen": "web"
+     },
      {
       "f": "09/12",
       "cliente": "muebles de pino ml",
@@ -2711,18 +2717,28 @@
     ]
    },
    "ons": {
-    "total": 7,
+    "total": 8,
     "origen": {
      "CLIENTE": 5,
      "Sin origen": 1,
-     "ChatGPT": 1
+     "ChatGPT": 1,
+     "web": 1
     },
     "estado": {
      "Presupuesto enviado": 4,
      "En Curso": 2,
-     "Desestimada": 1
+     "Desestimada": 1,
+     "Esperando contacto inicial": 1
     },
     "detalle": [
+     {
+      "f": "12/12",
+      "fecha": "2026-12-12 20:10",
+      "empresa": "XaQYtpJILMsdtwmsVZyo",
+      "origen": "web",
+      "titulo": "YiQi ERP - XaQYtpJILMsdtwmsVZyo",
+      "id": 37789
+     },
      {
       "f": "11/12",
       "fecha": "2026-12-11 14:49",
@@ -2842,7 +2858,7 @@
   }
  },
  "historico": {
-  "total": 4464,
+  "total": 4465,
   "desde": "2014-11-28",
   "estado": {
    "Desestimada": 2492,
@@ -2853,7 +2869,8 @@
    "Confirmada": 13,
    "Vencida": 10,
    "Presupuesto enviado": 8,
-   "Esperando presupuesto": 3
+   "Esperando presupuesto": 3,
+   "Esperando contacto inicial": 1
   },
   "enCursoNuevas": 35,
   "enCursoViejas": 0
@@ -2883,7 +2900,7 @@
    "2026-09": 8,
    "2026-10": 11,
    "2026-11": 6,
-   "2026-12": 7
+   "2026-12": 8
   },
   "cotiz_enviadas": {
    "2025-07": 10,
