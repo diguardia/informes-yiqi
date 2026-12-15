@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14",
+ "generado": "2026-12-15",
  "fuentes": [
   "API CONSULTA_COMERCIAL",
   "API COTIZACION_COMERCIAL",
@@ -2692,15 +2692,15 @@
    "consultas": {
     "total": 3,
     "origen": {
-     "web": 2,
-     "Precotizador web": 1
+     "Precotizador web": 2,
+     "web": 1
     },
     "detalle": [
      {
-      "f": "12/12",
-      "cliente": "XaQYtpJILMsdtwmsVZyo",
-      "contacto": "DahsUMjbevcdxhuAtekW QhjNAjPOfLmadzlAxzIgEG",
-      "origen": "web"
+      "f": "14/12",
+      "cliente": "Distribuidora Astro",
+      "contacto": "Fabricio Domené",
+      "origen": "Precotizador web"
      },
      {
       "f": "09/12",
@@ -2722,22 +2722,22 @@
      "CLIENTE": 5,
      "Sin origen": 1,
      "ChatGPT": 1,
-     "web": 1
+     "Precotizador web": 1
     },
     "estado": {
-     "Presupuesto enviado": 4,
-     "En Curso": 2,
+     "Presupuesto enviado": 3,
+     "En Curso": 3,
      "Desestimada": 1,
-     "Esperando contacto inicial": 1
+     "Confirmada": 1
     },
     "detalle": [
      {
-      "f": "12/12",
-      "fecha": "2026-12-12 20:10",
-      "empresa": "XaQYtpJILMsdtwmsVZyo",
-      "origen": "web",
-      "titulo": "YiQi ERP - XaQYtpJILMsdtwmsVZyo",
-      "id": 37789
+      "f": "14/12",
+      "fecha": "2026-12-14 12:55",
+      "empresa": "Distribuidora Astro",
+      "origen": "Precotizador web",
+      "titulo": "YiQi ERP - Distribuidora Astro",
+      "id": 37790
      },
      {
       "f": "11/12",
@@ -2798,17 +2798,24 @@
     ]
    },
    "cotizaciones": {
-    "emitidas": 6,
+    "emitidas": 7,
     "estado": {
-     "Enviada": 6
+     "Enviada": 5,
+     "Aprobada": 1,
+     "En preparación": 1
     },
     "enviadas": 6,
     "aprobadas": {
-     "n": 0,
-     "neto_impl": 0.0,
+     "n": 1,
+     "neto_impl": 476200.0,
      "neto_sop": null
     },
     "detalle": [
+     {
+      "f": "14/12",
+      "nro": "1581.1",
+      "estado": "En preparación"
+     },
      {
       "f": "11/12",
       "nro": "1580.1",
@@ -2822,7 +2829,7 @@
      {
       "f": "09/12",
       "nro": "1578.1",
-      "estado": "Enviada"
+      "estado": "Aprobada"
      },
      {
       "f": "09/12",
@@ -2864,15 +2871,14 @@
    "Desestimada": 2492,
    "Hibernando": 1418,
    "Concretada": 466,
-   "En Curso": 35,
+   "En Curso": 36,
    "Presentación enviada": 19,
-   "Confirmada": 13,
+   "Confirmada": 14,
    "Vencida": 10,
-   "Presupuesto enviado": 8,
-   "Esperando presupuesto": 3,
-   "Esperando contacto inicial": 1
+   "Presupuesto enviado": 7,
+   "Esperando presupuesto": 3
   },
-  "enCursoNuevas": 35,
+  "enCursoNuevas": 36,
   "enCursoViejas": 0
  },
  "series": {
@@ -3007,6 +3013,11 @@
     "n": 3,
     "neto_impl": 1752390.0,
     "neto_sop": 84272.0
+   },
+   "2026-12": {
+    "n": 1,
+    "neto_impl": 476200.0,
+    "neto_sop": 0.0
    }
   }
  }
