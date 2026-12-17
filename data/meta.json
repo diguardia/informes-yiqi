@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16T19:27:06.605Z",
+  "generado": "2026-12-17T15:48:17.472Z",
   "cuenta": "370211010327709",
   "version": "v25.0",
   "anio": 2026,
@@ -377,14 +377,14 @@
     },
     "2026": {
       "desde": "2026-01-01",
-      "hasta": "2026-12-16",
+      "hasta": "2026-12-17",
       "ytd": {
-        "alcance": 874124,
-        "gasto": 5035233,
-        "impresiones": 2120116,
-        "conv": 1577,
-        "inter": 184175,
-        "clics": 60059,
+        "alcance": 876164,
+        "gasto": 5044477,
+        "impresiones": 2127331,
+        "conv": 1579,
+        "inter": 184288,
+        "clics": 60160,
         "campanas": [
           {
             "nombre": "Puedes vender más / costos · Julio–Agosto",
@@ -420,10 +420,10 @@
           },
           {
             "nombre": "Precotizador · nov 2026",
-            "gasto": 412142,
-            "impresiones": 196509,
+            "gasto": 416816,
+            "impresiones": 203274,
             "resultadoTipo": "clics",
-            "resultado": 14443,
+            "resultado": 14539,
             "costoResultado": 29
           },
           {
@@ -452,11 +452,11 @@
           },
           {
             "nombre": "WhatsApp · operación en orden · dic 2026",
-            "gasto": 154352,
-            "impresiones": 12850,
+            "gasto": 158922,
+            "impresiones": 13300,
             "resultadoTipo": "conversaciones",
-            "resultado": 39,
-            "costoResultado": 3958
+            "resultado": 41,
+            "costoResultado": 3876
           },
           {
             "nombre": "[27/5/2026] Promoción de Formulario de YiQi - mayo de 2026 15:20",
@@ -1102,29 +1102,29 @@
           "key": "dic",
           "mes": 12,
           "desde": "2026-12-01",
-          "hasta": "2026-12-16",
+          "hasta": "2026-12-17",
           "parcial": true,
-          "alcance": 87663,
-          "gasto": 325986,
-          "impresiones": 146607,
-          "conv": 39,
-          "inter": 16996,
-          "clics": 4474,
+          "alcance": 90533,
+          "gasto": 335230,
+          "impresiones": 153822,
+          "conv": 41,
+          "inter": 17109,
+          "clics": 4575,
           "campanas": [
             {
               "nombre": "WhatsApp · operación en orden · dic 2026",
-              "gasto": 154352,
-              "impresiones": 12850,
+              "gasto": 158922,
+              "impresiones": 13300,
               "resultadoTipo": "conversaciones",
-              "resultado": 39,
-              "costoResultado": 3958
+              "resultado": 41,
+              "costoResultado": 3876
             },
             {
               "nombre": "Precotizador · nov 2026",
-              "gasto": 92492,
-              "impresiones": 64549,
+              "gasto": 97166,
+              "impresiones": 71314,
               "resultadoTipo": "clics",
-              "resultado": 2498,
+              "resultado": 2594,
               "costoResultado": 37
             },
             {
@@ -1149,14 +1149,14 @@
     }
   },
   "desde": "2026-01-01",
-  "hasta": "2026-12-16",
+  "hasta": "2026-12-17",
   "ytd": {
-    "alcance": 874124,
-    "gasto": 5035233,
-    "impresiones": 2120116,
-    "conv": 1577,
-    "inter": 184175,
-    "clics": 60059,
+    "alcance": 876164,
+    "gasto": 5044477,
+    "impresiones": 2127331,
+    "conv": 1579,
+    "inter": 184288,
+    "clics": 60160,
     "campanas": [
       {
         "nombre": "Puedes vender más / costos · Julio–Agosto",
@@ -1192,10 +1192,10 @@
       },
       {
         "nombre": "Precotizador · nov 2026",
-        "gasto": 412142,
-        "impresiones": 196509,
+        "gasto": 416816,
+        "impresiones": 203274,
         "resultadoTipo": "clics",
-        "resultado": 14443,
+        "resultado": 14539,
         "costoResultado": 29
       },
       {
@@ -1224,11 +1224,11 @@
       },
       {
         "nombre": "WhatsApp · operación en orden · dic 2026",
-        "gasto": 154352,
-        "impresiones": 12850,
+        "gasto": 158922,
+        "impresiones": 13300,
         "resultadoTipo": "conversaciones",
-        "resultado": 39,
-        "costoResultado": 3958
+        "resultado": 41,
+        "costoResultado": 3876
       },
       {
         "nombre": "[27/5/2026] Promoción de Formulario de YiQi - mayo de 2026 15:20",
@@ -1874,29 +1874,29 @@
       "key": "dic",
       "mes": 12,
       "desde": "2026-12-01",
-      "hasta": "2026-12-16",
+      "hasta": "2026-12-17",
       "parcial": true,
-      "alcance": 87663,
-      "gasto": 325986,
-      "impresiones": 146607,
-      "conv": 39,
-      "inter": 16996,
-      "clics": 4474,
+      "alcance": 90533,
+      "gasto": 335230,
+      "impresiones": 153822,
+      "conv": 41,
+      "inter": 17109,
+      "clics": 4575,
       "campanas": [
         {
           "nombre": "WhatsApp · operación en orden · dic 2026",
-          "gasto": 154352,
-          "impresiones": 12850,
+          "gasto": 158922,
+          "impresiones": 13300,
           "resultadoTipo": "conversaciones",
-          "resultado": 39,
-          "costoResultado": 3958
+          "resultado": 41,
+          "costoResultado": 3876
         },
         {
           "nombre": "Precotizador · nov 2026",
-          "gasto": 92492,
-          "impresiones": 64549,
+          "gasto": 97166,
+          "impresiones": 71314,
           "resultadoTipo": "clics",
-          "resultado": 2498,
+          "resultado": 2594,
           "costoResultado": 37
         },
         {
