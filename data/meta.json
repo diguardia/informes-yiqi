@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-26T15:41:42.233Z",
+  "generado": "2026-12-27T16:10:42.833Z",
   "cuenta": "370211010327709",
   "version": "v25.0",
   "anio": 2026,
@@ -377,14 +377,14 @@
     },
     "2026": {
       "desde": "2026-01-01",
-      "hasta": "2026-12-26",
+      "hasta": "2026-12-27",
       "ytd": {
-        "alcance": 917569,
-        "gasto": 5145324,
-        "impresiones": 2215200,
-        "conv": 1594,
-        "inter": 185273,
-        "clics": 61053,
+        "alcance": 931089,
+        "gasto": 5155757,
+        "impresiones": 2225342,
+        "conv": 1595,
+        "inter": 185380,
+        "clics": 61151,
         "campanas": [
           {
             "nombre": "Puedes vender más / costos · Julio–Agosto",
@@ -412,11 +412,11 @@
           },
           {
             "nombre": "Precotizador · nov 2026",
-            "gasto": 466982,
-            "impresiones": 286925,
+            "gasto": 472137,
+            "impresiones": 296467,
             "resultadoTipo": "clics",
-            "resultado": 15379,
-            "costoResultado": 30
+            "resultado": 15472,
+            "costoResultado": 31
           },
           {
             "nombre": "Instagram Post",
@@ -436,11 +436,11 @@
           },
           {
             "nombre": "WhatsApp · operación en orden · dic 2026",
-            "gasto": 209600,
-            "impresiones": 17509,
+            "gasto": 214880,
+            "impresiones": 18118,
             "resultadoTipo": "conversaciones",
-            "resultado": 56,
-            "costoResultado": 3743
+            "resultado": 57,
+            "costoResultado": 3770
           },
           {
             "nombre": "Publicación de Instagram: El sistema que opera...",
@@ -1102,29 +1102,29 @@
           "key": "dic",
           "mes": 12,
           "desde": "2026-12-01",
-          "hasta": "2026-12-26",
+          "hasta": "2026-12-27",
           "parcial": true,
-          "alcance": 136879,
-          "gasto": 436077,
-          "impresiones": 241691,
-          "conv": 56,
-          "inter": 18094,
-          "clics": 5468,
+          "alcance": 141356,
+          "gasto": 446510,
+          "impresiones": 251833,
+          "conv": 57,
+          "inter": 18201,
+          "clics": 5566,
           "campanas": [
             {
               "nombre": "WhatsApp · operación en orden · dic 2026",
-              "gasto": 209600,
-              "impresiones": 17509,
+              "gasto": 214880,
+              "impresiones": 18118,
               "resultadoTipo": "conversaciones",
-              "resultado": 56,
-              "costoResultado": 3743
+              "resultado": 57,
+              "costoResultado": 3770
             },
             {
               "nombre": "Precotizador · nov 2026",
-              "gasto": 147332,
-              "impresiones": 154965,
+              "gasto": 152487,
+              "impresiones": 164507,
               "resultadoTipo": "clics",
-              "resultado": 3434,
+              "resultado": 3527,
               "costoResultado": 43
             },
             {
@@ -1149,14 +1149,14 @@
     }
   },
   "desde": "2026-01-01",
-  "hasta": "2026-12-26",
+  "hasta": "2026-12-27",
   "ytd": {
-    "alcance": 917569,
-    "gasto": 5145324,
-    "impresiones": 2215200,
-    "conv": 1594,
-    "inter": 185273,
-    "clics": 61053,
+    "alcance": 931089,
+    "gasto": 5155757,
+    "impresiones": 2225342,
+    "conv": 1595,
+    "inter": 185380,
+    "clics": 61151,
     "campanas": [
       {
         "nombre": "Puedes vender más / costos · Julio–Agosto",
@@ -1184,11 +1184,11 @@
       },
       {
         "nombre": "Precotizador · nov 2026",
-        "gasto": 466982,
-        "impresiones": 286925,
+        "gasto": 472137,
+        "impresiones": 296467,
         "resultadoTipo": "clics",
-        "resultado": 15379,
-        "costoResultado": 30
+        "resultado": 15472,
+        "costoResultado": 31
       },
       {
         "nombre": "Instagram Post",
@@ -1208,11 +1208,11 @@
       },
       {
         "nombre": "WhatsApp · operación en orden · dic 2026",
-        "gasto": 209600,
-        "impresiones": 17509,
+        "gasto": 214880,
+        "impresiones": 18118,
         "resultadoTipo": "conversaciones",
-        "resultado": 56,
-        "costoResultado": 3743
+        "resultado": 57,
+        "costoResultado": 3770
       },
       {
         "nombre": "Publicación de Instagram: El sistema que opera...",
@@ -1874,29 +1874,29 @@
       "key": "dic",
       "mes": 12,
       "desde": "2026-12-01",
-      "hasta": "2026-12-26",
+      "hasta": "2026-12-27",
       "parcial": true,
-      "alcance": 136879,
-      "gasto": 436077,
-      "impresiones": 241691,
-      "conv": 56,
-      "inter": 18094,
-      "clics": 5468,
+      "alcance": 141356,
+      "gasto": 446510,
+      "impresiones": 251833,
+      "conv": 57,
+      "inter": 18201,
+      "clics": 5566,
       "campanas": [
         {
           "nombre": "WhatsApp · operación en orden · dic 2026",
-          "gasto": 209600,
-          "impresiones": 17509,
+          "gasto": 214880,
+          "impresiones": 18118,
           "resultadoTipo": "conversaciones",
-          "resultado": 56,
-          "costoResultado": 3743
+          "resultado": 57,
+          "costoResultado": 3770
         },
         {
           "nombre": "Precotizador · nov 2026",
-          "gasto": 147332,
-          "impresiones": 154965,
+          "gasto": 152487,
+          "impresiones": 164507,
           "resultadoTipo": "clics",
-          "resultado": 3434,
+          "resultado": 3527,
           "costoResultado": 43
         },
         {
