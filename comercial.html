@@ -5878,11 +5878,13 @@ function _grupoOrigen(o) {
   return 'otros';
 }
 
-/* Alcance, clics y conversaciones del mes segun meta.json ya hidratado. */
+/* Alcance, clics y conversaciones del mes segun meta.json ya hidratado.
+   Siempre del mismo año que el CRM, no del que se mira en Resumen Meta: si
+   no, al entrar 2027 el embudo cruzaba Meta 2027 con ONs de 2026. 28/12/2026. */
 function _metaMes(key) {
   const j = _metaJSON; if (!j) return null;
   const porAnio = (j.datos && typeof j.datos === 'object') ? j.datos : null;
-  const bloque = porAnio ? porAnio[String(_anioActivo || CRM_ANIO)] : j;
+  const bloque = porAnio ? porAnio[_crmJSON ? Object.keys(_crmJSON.meses)[0].slice(0, 4) : String(CRM_ANIO)] : j;
   if (!bloque) return null;
   if (key === 'ytd') return bloque.ytd || null;
   return (bloque.meses || []).find(m => m && m.key === key) || null;
