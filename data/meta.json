@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-30T19:42:53.373Z",
+  "generado": "2026-12-31T17:11:48.727Z",
   "cuenta": "370211010327709",
   "version": "v25.0",
   "anio": 2026,
@@ -377,14 +377,14 @@
     },
     "2026": {
       "desde": "2026-01-01",
-      "hasta": "2026-12-30",
+      "hasta": "2026-12-31",
       "ytd": {
-        "alcance": 941906,
-        "gasto": 5182398,
-        "impresiones": 2254423,
+        "alcance": 942909,
+        "gasto": 5186909,
+        "impresiones": 2263001,
         "conv": 1604,
-        "inter": 185766,
-        "clics": 61506,
+        "inter": 185856,
+        "clics": 61588,
         "campanas": [
           {
             "nombre": "Puedes vender más / costos · Julio–Agosto",
@@ -412,10 +412,10 @@
           },
           {
             "nombre": "Precotizador · nov 2026",
-            "gasto": 489628,
-            "impresiones": 324739,
+            "gasto": 494139,
+            "impresiones": 333317,
             "resultadoTipo": "clics",
-            "resultado": 15812,
+            "resultado": 15894,
             "costoResultado": 31
           },
           {
@@ -1102,14 +1102,14 @@
           "key": "dic",
           "mes": 12,
           "desde": "2026-12-01",
-          "hasta": "2026-12-30",
-          "parcial": true,
-          "alcance": 150447,
-          "gasto": 473151,
-          "impresiones": 280914,
+          "hasta": "2026-12-31",
+          "parcial": false,
+          "alcance": 153791,
+          "gasto": 477662,
+          "impresiones": 289492,
           "conv": 66,
-          "inter": 18587,
-          "clics": 5921,
+          "inter": 18677,
+          "clics": 6003,
           "campanas": [
             {
               "nombre": "WhatsApp · operación en orden · dic 2026",
@@ -1121,10 +1121,10 @@
             },
             {
               "nombre": "Precotizador · nov 2026",
-              "gasto": 169978,
-              "impresiones": 192779,
+              "gasto": 174489,
+              "impresiones": 201357,
               "resultadoTipo": "clics",
-              "resultado": 3867,
+              "resultado": 3949,
               "costoResultado": 44
             },
             {
@@ -1149,14 +1149,14 @@
     }
   },
   "desde": "2026-01-01",
-  "hasta": "2026-12-30",
+  "hasta": "2026-12-31",
   "ytd": {
-    "alcance": 941906,
-    "gasto": 5182398,
-    "impresiones": 2254423,
+    "alcance": 942909,
+    "gasto": 5186909,
+    "impresiones": 2263001,
     "conv": 1604,
-    "inter": 185766,
-    "clics": 61506,
+    "inter": 185856,
+    "clics": 61588,
     "campanas": [
       {
         "nombre": "Puedes vender más / costos · Julio–Agosto",
@@ -1184,10 +1184,10 @@
       },
       {
         "nombre": "Precotizador · nov 2026",
-        "gasto": 489628,
-        "impresiones": 324739,
+        "gasto": 494139,
+        "impresiones": 333317,
         "resultadoTipo": "clics",
-        "resultado": 15812,
+        "resultado": 15894,
         "costoResultado": 31
       },
       {
@@ -1874,14 +1874,14 @@
       "key": "dic",
       "mes": 12,
       "desde": "2026-12-01",
-      "hasta": "2026-12-30",
-      "parcial": true,
-      "alcance": 150447,
-      "gasto": 473151,
-      "impresiones": 280914,
+      "hasta": "2026-12-31",
+      "parcial": false,
+      "alcance": 153791,
+      "gasto": 477662,
+      "impresiones": 289492,
       "conv": 66,
-      "inter": 18587,
-      "clics": 5921,
+      "inter": 18677,
+      "clics": 6003,
       "campanas": [
         {
           "nombre": "WhatsApp · operación en orden · dic 2026",
@@ -1893,10 +1893,10 @@
         },
         {
           "nombre": "Precotizador · nov 2026",
-          "gasto": 169978,
-          "impresiones": 192779,
+          "gasto": 174489,
+          "impresiones": 201357,
           "resultadoTipo": "clics",
-          "resultado": 3867,
+          "resultado": 3949,
           "costoResultado": 44
         },
         {
